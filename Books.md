@@ -1,14 +1,13 @@
 # Books
 
-DAEMONS has [four short books beside your first console](#the-daemicoms-four-books), and two to find and read: **THE
-PROGRAMMER'S GUIDE TO THE HUMAN MIND** and **THE SUBTLE LAYER**. Those two are adapted from the author's own books and
-rewritten for the game's world, and every word of both is still DRAFT.
+DAEMONS has two books to find and read: **THE PROGRAMMER'S GUIDE TO THE HUMAN MIND** and **THE SUBTLE LAYER**. Both are
+adapted from the author's own books and rewritten for the game's world, and every word of both is still DRAFT.
 
-Each of the two stays hidden until you find it. The game never says where, and neither does this page. Once your save
-holds one, you can read it in the game and in the [companion](The-companion)'s LIBRARY (the app, the site and the Tab5), as an
+Each stays hidden until you find it. The game never says where, and neither does this page. Once your save holds one,
+you can read it in the game and in the [companion](The-companion)'s LIBRARY (the app, the site and the Tab5), as an
 open book: its cover, its contents, then each page in turn. In the app and on the site the LIBRARY is a bookcase: the
-books you have found stand face-out on its first shelf, FOUND IN THE GAME, above the MANUALS, [THE DAEMICOM](#the-daemicoms-four-books), HISTORY
-AND STUDY and YOUR OWN PAGES.
+books you have found stand face-out on its first shelf, FOUND IN THE GAME, above the MANUALS, HISTORY AND STUDY and YOUR
+OWN PAGES.
 
 The full text of each lives in one file, the one the game and the companion are both built from. It is linked
 below, so the words here never fall behind the game's.
@@ -82,7 +81,6 @@ it is there to be found is for each player to decide. What is said of it, and th
 
 ## The DAEMICOM's four books
 
-<<<<<<< HEAD
 These four are not hidden. They open from the old console in your bedroom, and in the companion's LIBRARY from the start.
 They are fables of a magpie who finds a mirror and a badger who builds a box for it, and each turns into plain
 instructions for the console itself. Every word is DRAFT.
@@ -99,19 +97,6 @@ instructions for the console itself. Every word is DRAFT.
 Each book is read aloud in a voice of its own. In the app, open a book in the LIBRARY and press **LISTEN**: a phone
 fetches it once and keeps it, so it plays with no signal. The manuals are recorded too. (LISTEN on the DAEMICOM's four
 comes with the next build of the app.)
-=======
-Four short books that need no finding. They lie beside the old console in your bedroom, where the game begins, and they
-stand on a shelf of their own, THE DAEMICOM, in the companion's LIBRARY, with or without a save. Every word is DRAFT.
-
-The DAEMICOM is a console of DAEMONS' own, for playing the game on a TV; the first book tells how it was found, as a
-fable with animals in it, and the other three teach it and its kit. Where a page says *(to come)*, that part is designed
-and not built yet.
-
-- **[THE LORE OF THE DAEMICOM](https://github.com/CodeMusic/DAEMONS/blob/main/docs/lore-of-the-daemicom.md):** a magpie finds a mirror, and a badger builds it a box
-- **[THE DAEMICOM USER MANUAL](https://github.com/CodeMusic/DAEMONS/blob/main/docs/daemicom-user-manual.md):** setting it up, playing, and putting it away
-- **[THE BOOK OF FAMILIARS](https://github.com/CodeMusic/DAEMONS/blob/main/docs/book-of-familiars.md):** the handhelds, the small pieces that walk
-- **[THE BOOK OF TALISMANS](https://github.com/CodeMusic/DAEMONS/blob/main/docs/book-of-talismans.md):** the controller, the keyboard and the mouse
->>>>>>> ab4b06c5b (T-622: the wiki's Books page has the DAEMICOM's four)
 
 ## The covers
 

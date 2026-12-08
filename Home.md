@@ -103,7 +103,7 @@ WALLED GARDEN, and its WARDEN its GATEKEEPER. What is done and what is not is ke
 - [Playing](Playing) -- patch your own cartridge's ROM and play, on an emulator, an iPhone or a real GBA
 - [The world](The-world) -- the clock, the seasons, the weather, the holidays, the instruments, the NOTEBOOK
 - [Editions](Editions) -- CONTENT and CONTEXT: what differs, and what never does
-- [Books](Books) -- THE GUIDE and THE SUBTLE LAYER, the two books to find, and [a rumour of a third](The-Hermetic-Layer)
+- [Books](Books) -- THE GUIDE and THE SUBTLE LAYER, the two books to find, the DAEMICOM's four beside your first console, and [a rumour of a third](The-Hermetic-Layer)
 - [The companion](The-companion) -- a daemon hosted on your phone, a watch or a board; the one app; the hub
 - [Building](Building) -- build both editions from source
 - [Releases](Releases) -- how a release is named and what it holds
@@ -119,9 +119,13 @@ WALLED GARDEN, and its WARDEN its GATEKEEPER. What is done and what is not is ke
 | [CodeMusic/gpt-play-pokemon-firered-daemons](https://github.com/CodeMusic/gpt-play-pokemon-firered-daemons) | the harness that lets a model play it |
 | [CodeMusic/daemons-companion](https://github.com/CodeMusic/daemons-companion) | the companion: app, server and firmware ([its wiki](https://github.com/CodeMusic/daemons-companion/wiki)) |
 | [CodeMusic/daemons-eudaimonia](https://github.com/CodeMusic/daemons-eudaimonia) | EUDAIMONIA to come; today the playground, the game in a browser, for demos and beta tests ([its wiki](https://github.com/CodeMusic/daemons-eudaimonia/wiki)) |
+<<<<<<< HEAD
 | [CodeMusic/daemons-embodied](https://github.com/CodeMusic/daemons-embodied) | DAEMONS EMBODIED: a daemon in a robot body, the PiDog first. Its program runs on a simulated body; no robot has moved yet ([the design, a PDF](https://github.com/CodeMusic/DAEMONS/blob/main/docs/DAEMONS-embodied.pdf)) |
 | [CodeMusic/daemons-site](https://github.com/CodeMusic/daemons-site) | the front door, [daemons.codemusic.ca](https://daemons.codemusic.ca/) |
 | [CodeMusic/daemons-blog](https://github.com/CodeMusic/daemons-blog) | THE BLOG, [blog.daemons.codemusic.ca](https://blog.daemons.codemusic.ca/), with the archive of three earlier blogs |
+=======
+| [CodeMusic/daemons-embodied](https://github.com/CodeMusic/daemons-embodied) | DAEMONS EMBODIED: a daemon in a robot body, the PiDog first. Designed and reviewed, nothing built yet ([the design, a PDF](https://github.com/CodeMusic/DAEMONS/blob/main/docs/DAEMONS-embodied.pdf)) |
+>>>>>>> ab4b06c5b (T-622: the wiki's Books page has the DAEMICOM's four)
 
 *DAEMONS is a fan project, unaffiliated with and unendorsed by Nintendo, Creatures Inc. or GAME FREAK Inc. Pokémon is
 their trademark. Enormous thanks to [pret](https://github.com/pret), whose decompilations make it possible.*
